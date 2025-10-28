@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cards{
+    width: 200px;
+    height: 300px;
+    border: 1px solid rgb(131, 86, 86);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    text-align: left;
+}
+.profile{
+    width: 50px;
+    height: 50px;
+    background-color: aqua;
+    border-radius: 100%;
+}
+button{
+    background: rgb(3, 121, 121);
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.header-text{
+    text-align: center;
+}
